@@ -17,13 +17,13 @@
 
 ## 🟣 숙제 업로드 컨벤션
 ### 👾 branch 규칙
-브랜치는 ```(대제목)/(내가담당한소제목)``` 으로 합니다.
+브랜치는 ```(대or중제목)/(내가담당한소제목)``` 으로 합니다.
 ```
-CS/basic
+CA/basic
 DB/key
 ```
 - 대제목 약자 아래로 통일
-  - CS: Computer Science
+  - CA: Computer Architecture
   - DS: Data Structure
   - DB: Database
   - NW: Network
