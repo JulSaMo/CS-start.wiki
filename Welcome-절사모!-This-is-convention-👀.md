@@ -1,4 +1,4 @@
-# Welcome to the ✨CS-start✨ wiki!
+# ✨CS-start✨ HW convention
 
 
 ## 🟣 정기 회의
