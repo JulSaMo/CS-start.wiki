@@ -7,5 +7,6 @@
 |[Docs]|프로젝트 readme등 문서 수정|
 |[Add]|공부한 파일 업로드할 때 Add 키워드 사용|
 |[Fix]|공부한 내용 수정, 오타나 잘못된 정보 수정등|
+|[Wip]|work in progress, 작성중!|
 |[Remove]|파일 삭제|
 
